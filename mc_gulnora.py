@@ -484,7 +484,7 @@ def forecast_with_mse_and_ci(var_model, df, steps=10, alpha=0.05):
 def load_assets_from_yaml():
     """Load all assets from the YAML configuration file"""
     try:
-        yaml_path = Path(r"Gulnora\assets.yaml")
+        yaml_path = Path(r"assets.yaml")
         if not yaml_path.exists():
             st.error("assets.yaml file not found. Please ensure it's in the same directory.")
             return {}
